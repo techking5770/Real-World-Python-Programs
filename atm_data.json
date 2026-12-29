@@ -1,0 +1,12 @@
+{
+    "name": "Sagar",
+    "pin": "1234",
+    "balance": 7000.0,
+    "transactions": [
+        {
+            "type": "Deposit",
+            "amount": 2000.0,
+            "date": "29-12-2026 13:11:37"
+        }
+    ]
+}
